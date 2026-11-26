@@ -8,10 +8,7 @@
  * recebidos por parametro, e incrementar *totalMovimentacoes.
  */
 
-void registrarMovimentacao(Movimentacao movimentacoes[],
-                            int *totalMovimentacoes,
-                            int id_cliente, int pontos,
-                            const char *tipo, const char *data)
+void registrarMovimentacao(Movimentacao movimentacoes[], int *totalMovimentacoes, int id_cliente, int pontos, const char *tipo, const char *data)
 {
     int posicao;
 
