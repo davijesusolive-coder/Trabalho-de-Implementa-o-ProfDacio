@@ -11,9 +11,9 @@
  */
 void cadastrarCliente(Cliente clientes[], int *totalClientes, Fidelidade fidelidades[], int *totalFidelidades)
 {
-    Cliente novoCliente;
+    Cliente novoCliente; //Variavel temporaria para adição de novo cliente.
 
-    if (*totalClientes >= MAX_CLIENTES) {
+    if (*totalClientes >= MAX_CLIENTES){
         printf("Limite de clientes atingido!\n");
         return;
     }
@@ -81,9 +81,9 @@ void listarClientes(Cliente clientes[], int totalClientes)
     return;
 }
 
-    for (int i = 0; i < totalClientes; i++) {
+    for (int i = 0; i < totalClientes; i++){
 
-        if (clientes[i].ativo == 1) {
+        if (clientes[i].ativo == 1){
 
             printf("\nID: %d\n", clientes[i].id_cliente);
             printf("Nome: %s\n", clientes[i].nome);
