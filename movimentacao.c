@@ -15,14 +15,12 @@ void registrarMovimentacao(Movimentacao movimentacoes[],
 {
     int posicao;
 
-    if (movimentacoes == NULL || totalMovimentacoes == NULL ||
-        tipo == NULL || data == NULL) {
+    if (movimentacoes == NULL || totalMovimentacoes == NULL ||  tipo == NULL || data == NULL) {
         printf("Erro: dados invalidos.\n");
         return;
     }
 
-    if (*totalMovimentacoes < 0 ||
-        *totalMovimentacoes >= MAX_MOVIMENTACOES) {
+    if (*totalMovimentacoes < 0 ||  *totalMovimentacoes >= MAX_MOVIMENTACOES) {
         printf("Limite de movimentacoes atingido!\n");
         return;
     }
