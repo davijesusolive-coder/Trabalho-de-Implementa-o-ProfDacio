@@ -169,13 +169,7 @@ void resgatarBeneficio(Fidelidade fidelidades[], int totalFidelidades, Movimenta
 }
 
 
-void consultarSorteio(
-    Cliente clientes[],
-    int totalClientes,
-    Fidelidade fidelidades[],
-    int totalFidelidades
-)
-{
+void consultarSorteio(Cliente clientes[], int totalClientes, Fidelidade fidelidades[], int totalFidelidades){
     int totalParticipantes = 0;
 
     printf("\n===== CONSULTAR SORTEIO =====\n");
