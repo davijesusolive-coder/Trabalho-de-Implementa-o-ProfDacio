@@ -21,13 +21,7 @@ static void limparBufferEntrada(void)
 
 // Solicita o ID do cartao, permite escolher um beneficio, verifica se existem pontos suficientes, desconta os pontos e registra a movimentacao como Debito.
 
-void resgatarBeneficio(
-    Fidelidade fidelidades[],
-    int totalFidelidades,
-    Movimentacao movimentacoes[],
-    int *totalMovimentacoes
-)
-{
+void resgatarBeneficio(Fidelidade fidelidades[], int totalFidelidades, Movimentacao movimentacoes[], int *totalMovimentacoes){
     int idFidelidade;
     int opcaoBeneficio;
     int indiceFidelidade = -1;
